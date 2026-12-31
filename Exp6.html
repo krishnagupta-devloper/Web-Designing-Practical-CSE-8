@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exp 6 - E-commerce Product Page</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #121212; color: #f1f1f1; margin: 0; padding: 40px 20px; display: flex; justify-content: center; }
+    .product-card { display: flex; flex-wrap: wrap; background: #1e1e1e; border-radius: 12px; overflow: hidden; max-width: 800px; border: 1px solid #333; }
+    .product-img { flex: 1 1 300px; background: #2a2a2a; display: flex; align-items: center; justify-content: center; padding: 20px; }
+    .product-img img { max-width: 100%; border-radius: 8px; }
+    .product-info { flex: 1 1 350px; padding: 25px; }
+    .price { font-size: 24px; color: #ffb74d; font-weight: bold; margin: 10px 0; }
+    .old-price { text-decoration: line-through; color: #888; font-size: 16px; margin-left: 8px; }
+    ul { color: #ccc; padding-left: 18px; line-height: 1.6; }
+    .btn { display: inline-block; padding: 12px 22px; background: #ffb74d; color: #000; text-decoration: none; border-radius: 6px; font-weight: bold; margin-top: 15px; border: none; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <div class="product-card">
+    <div class="product-img">
+      <img src="https://via.placeholder.com/300x300?text=Wireless+Headphones" alt="Wireless Headphones">
+    </div>
+    <div class="product-info">
+      <h2>Pro Wireless Noise-Cancelling Headphones</h2>
+      <p style="color: #aaa;">Brand: TechKart Audio</p>
+      <div class="price">₹2,999 <span class="old-price">₹4,999</span></div>
+      <ul>
+        <li>40 Hours Battery Playback</li>
+        <li>Active Noise Cancellation (ANC)</li>
+        <li>Bluetooth 5.3 with Low Latency</li>
+        <li>Fast USB-C Charging</li>
+      </ul>
+      <button class="btn">Add to Cart</button>
+    </div>
+  </div>
+</body>
+</html>

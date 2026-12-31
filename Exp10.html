@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exp 10 - Responsive E-commerce Navbar</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: Arial, sans-serif; background: #121212; color: #f1f1f1; }
+    .navbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; background: #131921; padding: 12px 24px; gap: 15px; }
+    .logo { font-size: 22px; font-weight: bold; color: #ffb74d; text-decoration: none; }
+    .search-box { display: flex; flex: 1; max-width: 450px; min-width: 200px; }
+    .search-box input { flex: 1; padding: 8px 12px; border: none; border-radius: 4px 0 0 4px; }
+    .search-box button { padding: 8px 16px; background: #ffb74d; border: none; border-radius: 0 4px 4px 0; font-weight: bold; cursor: pointer; }
+    .nav-links { display: flex; gap: 18px; align-items: center; }
+    .nav-links a { color: #fff; text-decoration: none; font-size: 14px; }
+    .nav-links a:hover { color: #ffb74d; }
+    @media (max-width: 600px) {
+      .navbar { flex-direction: column; align-items: stretch; text-align: center; }
+      .nav-links { justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <a href="#" class="logo">TechKart</a>
+    <div class="search-box">
+      <input type="text" placeholder="Search products, brands...">
+      <button>Search</button>
+    </div>
+    <nav class="nav-links">
+      <a href="#">Deals</a>
+      <a href="#">Orders</a>
+      <a href="#">Account</a>
+      <a href="#">Cart (0)</a>
+    </nav>
+  </header>
+  <main style="padding: 40px 24px;">
+    <h2>Responsive E-commerce Navbar</h2>
+    <p style="margin-top: 8px; color: #aaa;">Resize the browser window to see it adapt cleanly for mobile screens.</p>
+  </main>
+</body>
+</html>

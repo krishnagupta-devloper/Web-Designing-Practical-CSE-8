@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exp 4 - Hotel Room Booking Form</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #121212; color: #f1f1f1; display: flex; justify-content: center; padding: 30px; }
+    .form-box { background: #1e1e1e; padding: 25px 30px; border-radius: 10px; width: 100%; max-width: 450px; border: 1px solid #333; }
+    h2 { text-align: center; color: #4fc3f7; margin-top: 0; }
+    label { display: block; margin-top: 12px; font-size: 14px; color: #ccc; }
+    input, select, textarea { width: 100%; padding: 10px; margin-top: 5px; border-radius: 6px; border: 1px solid #444; background: #2a2a2a; color: #fff; box-sizing: border-box; }
+    button { width: 100%; padding: 12px; margin-top: 20px; background: #4fc3f7; color: #000; border: none; border-radius: 6px; font-weight: bold; cursor: pointer; }
+    button:hover { background: #29b6f6; }
+  </style>
+</head>
+<body>
+  <div class="form-box">
+    <h2>Hotel Room Booking</h2>
+    <form>
+      <label for="name">Full Name</label>
+      <input type="text" id="name" placeholder="Krishna Sharma" required>
+
+      <label for="email">Email Address</label>
+      <input type="email" id="email" placeholder="example@email.com" required>
+
+      <label for="checkin">Check-in Date</label>
+      <input type="date" id="checkin" required>
+
+      <label for="checkout">Check-out Date</label>
+      <input type="date" id="checkout" required>
+
+      <label for="room">Room Type</label>
+      <select id="room">
+        <option>Single Room – ₹1,500/night</option>
+        <option>Double Room – ₹2,800/night</option>
+        <option>Deluxe Suite – ₹5,000/night</option>
+      </select>
+
+      <label for="guests">Number of Guests</label>
+      <input type="number" id="guests" min="1" max="6" value="1">
+
+      <label for="requests">Special Requests</label>
+      <textarea id="requests" rows="3" placeholder="Any special needs..."></textarea>
+
+      <button type="submit">Book Now</button>
+    </form>
+  </div>
+</body>
+</html>

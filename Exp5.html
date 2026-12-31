@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exp 5 - Student Registration Form</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #121212; color: #f1f1f1; display: flex; justify-content: center; padding: 30px; }
+    .container { background: #1e1e1e; padding: 25px 30px; border-radius: 10px; width: 100%; max-width: 480px; border: 1px solid #333; }
+    h2 { text-align: center; color: #81c784; margin-top: 0; }
+    label { display: block; margin-top: 12px; font-size: 14px; color: #ccc; }
+    input, select { width: 100%; padding: 10px; margin-top: 5px; border-radius: 6px; border: 1px solid #444; background: #2a2a2a; color: #fff; box-sizing: border-box; }
+    .inline-group { display: flex; gap: 15px; margin-top: 6px; }
+    .inline-group label { display: inline-flex; align-items: center; gap: 6px; margin-top: 0; color: #fff; }
+    .inline-group input { width: auto; margin-top: 0; }
+    button { width: 100%; padding: 12px; margin-top: 20px; background: #81c784; color: #000; border: none; border-radius: 6px; font-weight: bold; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Student Registration Form</h2>
+    <form>
+      <label for="sname">Student Name</label>
+      <input type="text" id="sname" placeholder="Krishna Sharma" required>
+
+      <label for="roll">Roll Number</label>
+      <input type="text" id="roll" placeholder="2026B01010888" required>
+
+      <label for="dob">Date of Birth</label>
+      <input type="date" id="dob" required>
+
+      <label>Gender</label>
+      <div class="inline-group">
+        <label><input type="radio" name="gender" value="Male" checked> Male</label>
+        <label><input type="radio" name="gender" value="Female"> Female</label>
+        <label><input type="radio" name="gender" value="Other"> Other</label>
+      </div>
+
+      <label for="branch">Branch</label>
+      <select id="branch">
+        <option>B.Tech CSE</option>
+        <option>B.Tech IT</option>
+        <option>B.Tech ECE</option>
+        <option>B.Tech ME</option>
+      </select>
+
+      <label for="email">College Email</label>
+      <input type="email" id="email" placeholder="student@abes.ac.in" required>
+
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" placeholder="9630077416" required>
+
+      <button type="submit">Register</button>
+    </form>
+  </div>
+</body>
+</html>
